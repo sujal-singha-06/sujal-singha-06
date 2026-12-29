@@ -18,6 +18,9 @@
 <a href="https://github.com/sujal-singha-06?tab=repositories">
   <img src="https://img.shields.io/badge/PUBLIC%20REPOS-6-7c3aed?style=for-the-badge&labelColor=0d1117" alt="Repos" />
 </a>
+<a href="https://www.linkedin.com/in/sujal-singha-b082a024b/">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" />
+</a>
 
 </div>
 
@@ -28,6 +31,7 @@
 ```yaml
 name: Sujal Singha
 github: sujal-singha-06
+linkedin: https://www.linkedin.com/in/sujal-singha-b082a024b/
 focus:
   - Model Context Protocol (MCP) & AI Agent Tooling
   - Machine Learning & Applied AI (Healthcare, Detection, Analytics)
